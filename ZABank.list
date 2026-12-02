@@ -1,0 +1,21 @@
+# NAME: ZABank
+# DESCRIPTION: 香港众安银行 (ZA Bank) 分流规则集（适用于 Loon / Surge / Shadowrocket）
+# UPDATED: 2026-12-02
+
+# 核心主域与 App API 网关 / H5 / 设备指纹风控 / 在线客服
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zabank.com
+DOMAIN-SUFFIX,zabank.com.hk
+
+# 众安国际静态资源与前端 H5 CDN
+DOMAIN-SUFFIX,zaticdn.com
+
+# 投资理财 / 加密资产 / 金融服务 / 生态与保险联动
+DOMAIN-SUFFIX,zainvest.group
+DOMAIN-SUFFIX,zafinsvc.com
+DOMAIN-SUFFIX,zajourney.com
+DOMAIN-SUFFIX,zafamily.com
+DOMAIN-SUFFIX,zainsure.com
+
+# 众安科技底层技术与安全服务
+DOMAIN-SUFFIX,zhongan.io
